@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete HTML Notes</title>
+  <style>
+    body{
+      background-color: #1e1e2f;
+      color: rgb(134, 196, 196);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>COMPLETE HTML NOTES</h1>
+    <p><em>Beginner-Friendly HTML Revision Notes</em></p>
+  </header>
+
+  <hr>
+
+  <main>
+
+    <section>
+      <h2>1. Basic HTML Structure</h2>
+
+      <table border="1">
+        <tr>
+          <th>Keyword</th>
+          <th>Meaning</th>
+        </tr>
+        <tr>
+          <td><code>&lt;!DOCTYPE html&gt;</code></td>
+          <td>Tells the browser to use HTML5 rules.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;html&gt;</code></td>
+          <td>Root element containing the entire webpage.</td>
+        </tr>
+        <tr>
+          <td><code>lang="en"</code></td>
+          <td>Sets the webpage language to English.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;head&gt;</code></td>
+          <td>Stores webpage information and settings.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;meta&gt;</code></td>
+          <td>Provides additional webpage information.</td>
+        </tr>
+        <tr>
+          <td><code>charset="UTF-8"</code></td>
+          <td>Supports different languages and symbols.</td>
+        </tr>
+        <tr>
+          <td><code>name="viewport"</code></td>
+          <td>Configures the webpage's viewport.</td>
+        </tr>
+        <tr>
+          <td><code>width=device-width</code></td>
+          <td>Matches webpage width to device width.</td>
+        </tr>
+        <tr>
+          <td><code>initial-scale=1.0</code></td>
+          <td>Sets initial zoom to 100%.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;title&gt;</code></td>
+          <td>Sets the browser tab title.</td>
+        </tr>
+        <tr>
+          <td><code>&lt;body&gt;</code></td>
+          <td>Contains visible webpage content.</td>
+        </tr>
+      </table>
+
+      <p><strong>Remember:</strong> <code>&lt;head&gt;</code> contains webpage information; <code>&lt;body&gt;</code>
+        contains visible content.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>2. What is Live Server?</h2>
+
+      <p>Live Server is a VS Code extension that starts a local HTTP server and automatically reloads the browser when
+        you save changes.</p>
+
+      <h3>How it works</h3>
+      <ol>
+        <li>Install the Live Server extension.</li>
+        <li>Open your HTML file and click <strong>Go Live</strong>.</li>
+        <li>It starts a local HTTP server.</li>
+        <li>It provides a URL, such as <code>http://127.0.0.1:5500</code>.</li>
+        <li>The browser sends an HTTP request.</li>
+        <li>The server sends the HTML file to the browser.</li>
+        <li>The browser displays the webpage.</li>
+        <li>When you save changes, Live Server triggers a browser reload.</li>
+      </ol>
+
+      <h3>Important terms</h3>
+      <ul>
+        <li><strong>Localhost:</strong> Your own computer acting as a server.</li>
+        <li><strong>HTTP:</strong> Communication protocol between browser and server.</li>
+        <li><strong>File Watching:</strong> Monitoring files for changes.</li>
+        <li><strong>Browser Reload:</strong> Refreshing the page to show updates.</li>
+      </ul>
+
+      <p>Live Server serves your files through HTTP. It does not convert HTML into another language.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>3. Why index.html?</h2>
+
+      <p><code>index.html</code> is a common default filename used by web servers for a website's homepage.</p>
+
+      <ul>
+        <li><code>index.html</code>: Common default homepage.</li>
+        <li><code>about.html</code>: About page.</li>
+        <li><code>contact.html</code>: Contact page.</li>
+        <li><code>google.html</code>: Also a valid HTML filename.</li>
+      </ul>
+
+      <p>Servers commonly look for <code>index.html</code> when someone visits a website directory. Other filenames are
+        valid, but <code>index.html</code> is conventionally preferred.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>4. HTML Elements</h2>
+
+      <p>An HTML element generally consists of three parts:</p>
+
+      <ol>
+        <li><strong>Opening tag:</strong> Starts the element.</li>
+        <li><strong>Content:</strong> Information inside the element.</li>
+        <li><strong>Closing tag:</strong> Ends the element.</li>
+      </ol>
+
+      <pre><code>&lt;p&gt;Hello World&lt;/p&gt;</code></pre>
+
+      <ul>
+        <li><code>&lt;p&gt;</code>: Opening tag.</li>
+        <li><code>Hello World</code>: Content.</li>
+        <li><code>&lt;/p&gt;</code>: Closing tag.</li>
+        <li>Complete structure: HTML element.</li>
+      </ul>
+
+      <h3>Types of HTML Elements</h3>
+
+      <h4>1. Paired Elements</h4>
+      <p>Have opening and closing tags.</p>
+
+      <pre><code>&lt;h1&gt;Hello&lt;/h1&gt;</code></pre>
+
+      <h4>2. Void Elements</h4>
+      <p>Have no closing tag or inner content.</p>
+
+      <pre><code>&lt;img src="photo.jpg" alt="Photo"&gt;
+&lt;br&gt;
+&lt;hr&gt;
+&lt;input type="text"&gt;</code></pre>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>5. HTML Comments</h2>
+
+      <p>Comments are notes in HTML code that browsers do not display as normal webpage content.</p>
+
+      <pre><code>&lt;!-- This is an HTML comment --&gt;
+
+&lt;h1&gt;Hello World&lt;/h1&gt;</code></pre>
+
+      <h3>Uses</h3>
+      <ul>
+        <li>Explain code.</li>
+        <li>Leave notes for developers.</li>
+        <li>Temporarily mark code during development.</li>
+      </ul>
+
+      <p>Comments are visible in page source. Never store passwords or confidential information in them.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>6. Is HTML Case-Sensitive?</h2>
+
+      <p>HTML tag and attribute names are generally case-insensitive.</p>
+
+      <pre><code>&lt;h1&gt;Hello&lt;/h1&gt;
+&lt;H1&gt;Hello&lt;/H1&gt;</code></pre>
+
+      <p>Both work, but lowercase is the modern coding convention.</p>
+
+      <p><strong>Note:</strong> Attribute values, IDs, class names and other values can be case-sensitive depending on
+        their context.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>7. HTML Attributes</h2>
+
+      <p>Attributes provide additional information or configuration to HTML elements. They are generally written inside
+        opening tags.</p>
+
+      <pre><code>&lt;a href="https://google.com" target="_blank"&gt;
+    Visit Google
+&lt;/a&gt;</code></pre>
+
+      <ul>
+        <li><code>href</code>: Attribute name.</li>
+        <li><code>https://google.com</code>: Attribute value.</li>
+        <li><code>target="_blank"</code>: Opens the link in a new browsing context, commonly a new tab.</li>
+      </ul>
+
+      <h3>Common HTML Attributes</h3>
+
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>id</td>
+          <td>Gives an element a unique identifier within the page.</td>
+        </tr>
+        <tr>
+          <td>class</td>
+          <td>Groups elements for CSS styling or JavaScript selection.</td>
+        </tr>
+        <tr>
+          <td>style</td>
+          <td>Adds inline CSS.</td>
+        </tr>
+        <tr>
+          <td>title</td>
+          <td>Provides additional information, often as a tooltip.</td>
+        </tr>
+        <tr>
+          <td>href</td>
+          <td>Specifies a hyperlink destination.</td>
+        </tr>
+        <tr>
+          <td>src</td>
+          <td>Specifies an image or media resource location.</td>
+        </tr>
+        <tr>
+          <td>alt</td>
+          <td>Provides alternative text for an image.</td>
+        </tr>
+        <tr>
+          <td>target</td>
+          <td>Specifies where a linked resource opens.</td>
+        </tr>
+        <tr>
+          <td>type</td>
+          <td>Specifies an input or button type.</td>
+        </tr>
+      </table>
+
+      <h3>Types of Attributes</h3>
+
+      <ul>
+        <li><strong>Global Attributes:</strong> Work on most HTML elements, such as <code>id</code>, <code>class</code>
+          and <code>title</code>.</li>
+        <li><strong>Element-Specific Attributes:</strong> Work on particular elements, such as <code>href</code> on
+          links.</li>
+        <li><strong>Boolean Attributes:</strong> Their presence generally means true, such as <code>required</code> and
+          <code>disabled</code>.</li>
+      </ul>
+
+      <h3>ID vs Class</h3>
+
+      <table border="1">
+        <tr>
+          <th>ID</th>
+          <th>Class</th>
+        </tr>
+        <tr>
+          <td>Identifies a specific element.</td>
+          <td>Groups multiple elements.</td>
+        </tr>
+        <tr>
+          <td>Should be unique within a document.</td>
+          <td>Can be reused.</td>
+        </tr>
+        <tr>
+          <td>Selected in CSS using #.</td>
+          <td>Selected in CSS using .</td>
+        </tr>
+        <tr>
+          <td>An element should not have duplicate IDs.</td>
+          <td>An element can have multiple classes.</td>
+        </tr>
+      </table>
+
+      <h4>Example</h4>
+
+      <pre><code>&lt;h1 id="heading"&gt;My Website&lt;/h1&gt;
+
+&lt;p class="text"&gt;First paragraph&lt;/p&gt;
+&lt;p class="text"&gt;Second paragraph&lt;/p&gt;</code></pre>
+
+      <p><strong>Remember:</strong> ID = Specific element. Class = Group of elements.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>8. HTML Text and Heading Tags</h2>
+
+      <table border="1">
+        <tr>
+          <th>Tag</th>
+          <th>Purpose</th>
+          <th>Example</th>
+        </tr>
+        <tr>
+          <td>&lt;h1&gt;</td>
+          <td>Main or highest-level heading.</td>
+          <td>Page title</td>
+        </tr>
+        <tr>
+          <td>&lt;h2&gt;</td>
+          <td>Second-level heading.</td>
+          <td>About section</td>
+        </tr>
+        <tr>
+          <td>&lt;h3&gt; to &lt;h6&gt;</td>
+          <td>Progressively lower-level headings.</td>
+          <td>Subsections</td>
+        </tr>
+        <tr>
+          <td>&lt;p&gt;</td>
+          <td>Defines a paragraph.</td>
+          <td>Hello World</td>
+        </tr>
+        <tr>
+          <td>&lt;br&gt;</td>
+          <td>Inserts a line break.</td>
+          <td>Hello / World</td>
+        </tr>
+        <tr>
+          <td>&lt;hr&gt;</td>
+          <td>Represents a thematic break.</td>
+          <td>Topic divider</td>
+        </tr>
+        <tr>
+          <td>&lt;strong&gt;</td>
+          <td>Marks strongly important text.</td>
+          <td>Warning</td>
+        </tr>
+        <tr>
+          <td>&lt;em&gt;</td>
+          <td>Adds stress emphasis.</td>
+          <td>Really important</td>
+        </tr>
+        <tr>
+          <td>&lt;b&gt;</td>
+          <td>Draws attention without extra importance.</td>
+          <td>Keyword</td>
+        </tr>
+        <tr>
+          <td>&lt;i&gt;</td>
+          <td>Represents alternate voice, mood or terminology.</td>
+          <td>Technical term</td>
+        </tr>
+        <tr>
+          <td>&lt;u&gt;</td>
+          <td>Marks text with a non-textual annotation.</td>
+          <td>Annotated text</td>
+        </tr>
+        <tr>
+          <td>&lt;mark&gt;</td>
+          <td>Highlights relevant text.</td>
+          <td>Important word</td>
+        </tr>
+        <tr>
+          <td>&lt;small&gt;</td>
+          <td>Represents fine print or side comments.</td>
+          <td>Small note</td>
+        </tr>
+        <tr>
+          <td>&lt;del&gt;</td>
+          <td>Represents deleted text.</td>
+          <td>Old price</td>
+        </tr>
+        <tr>
+          <td>&lt;ins&gt;</td>
+          <td>Represents added text.</td>
+          <td>New price</td>
+        </tr>
+        <tr>
+          <td>&lt;sub&gt;</td>
+          <td>Displays text below the normal line.</td>
+          <td>H₂O</td>
+        </tr>
+        <tr>
+          <td>&lt;sup&gt;</td>
+          <td>Displays text above the normal line.</td>
+          <td>x²</td>
+        </tr>
+      </table>
+
+      <h3>Confusing Text Tags</h3>
+
+      <h4>&lt;strong&gt; vs &lt;b&gt;</h4>
+      <ul>
+        <li><code>strong</code>: Indicates strong importance.</li>
+        <li><code>b</code>: Draws visual attention without extra importance.</li>
+      </ul>
+
+      <h4>&lt;em&gt; vs &lt;i&gt;</h4>
+      <ul>
+        <li><code>em</code>: Adds stress or emphasis when read.</li>
+        <li><code>i</code>: Represents an alternate voice, mood or technical term.</li>
+      </ul>
+
+      <p><strong>Emphasized</strong> means giving extra stress to a word or sentence.</p>
+
+      <pre><code>&lt;p&gt;I &lt;em&gt;really&lt;/em&gt; want to learn programming.&lt;/p&gt;</code></pre>
+
+      <h4>&lt;del&gt; and &lt;ins&gt;</h4>
+
+      <ul>
+        <li><code>del</code>: Represents information removed or replaced.</li>
+        <li><code>ins</code>: Represents newly added information.</li>
+      </ul>
+
+      <pre><code>&lt;p&gt;Old price: &lt;del&gt;₹1000&lt;/del&gt;&lt;/p&gt;
+&lt;p&gt;New price: &lt;ins&gt;₹700&lt;/ins&gt;&lt;/p&gt;</code></pre>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>9. HTML Links and Media Tags</h2>
+
+      <table border="1">
+        <tr>
+          <th>Tag</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>&lt;a&gt;</td>
+          <td>Creates a hyperlink to another page, website, file or location.</td>
+        </tr>
+        <tr>
+          <td>&lt;img&gt;</td>
+          <td>Displays an image.</td>
+        </tr>
+        <tr>
+          <td>&lt;audio&gt;</td>
+          <td>Embeds playable audio.</td>
+        </tr>
+        <tr>
+          <td>&lt;video&gt;</td>
+          <td>Embeds playable video.</td>
+        </tr>
+        <tr>
+          <td>&lt;source&gt;</td>
+          <td>Provides a media source for audio, video or picture elements.</td>
+        </tr>
+        <tr>
+          <td>&lt;iframe&gt;</td>
+          <td>Embeds another HTML page or external content.</td>
+        </tr>
+        <tr>
+          <td>&lt;figure&gt;</td>
+          <td>Groups self-contained content, such as an image or diagram.</td>
+        </tr>
+        <tr>
+          <td>&lt;figcaption&gt;</td>
+          <td>Provides a caption for figure content.</td>
+        </tr>
+      </table>
+
+      <h3>Figure and Figcaption</h3>
+
+      <p><code>&lt;figure&gt;</code> groups independent content; <code>&lt;figcaption&gt;</code> describes that content.
+      </p>
+
+      <pre><code>&lt;figure&gt;
+    &lt;img src="mountain.jpg" alt="Snow-covered mountain"&gt;
+
+    &lt;figcaption&gt;
+        A mountain covered in snow.
+    &lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+
+      <h3>Important Media Attributes</h3>
+
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>href</td>
+          <td>Specifies a link destination.</td>
+        </tr>
+        <tr>
+          <td>src</td>
+          <td>Specifies an image or media file location.</td>
+        </tr>
+        <tr>
+          <td>alt</td>
+          <td>Provides alternative text for an image.</td>
+        </tr>
+        <tr>
+          <td>controls</td>
+          <td>Displays media controls.</td>
+        </tr>
+        <tr>
+          <td>autoplay</td>
+          <td>Requests automatic playback.</td>
+        </tr>
+        <tr>
+          <td>loop</td>
+          <td>Repeats media playback.</td>
+        </tr>
+        <tr>
+          <td>muted</td>
+          <td>Starts media without sound.</td>
+        </tr>
+        <tr>
+          <td>target="_blank"</td>
+          <td>Opens a link in a new browsing context.</td>
+        </tr>
+      </table>
+
+      <h3>Important Image Attributes</h3>
+
+      <ul>
+        <li><code>width</code>, <code>height</code>: Set image dimensions.</li>
+        <li><code>loading="lazy"</code>: Defers loading of offscreen images until they approach the viewport.</li>
+        <li><code>loading="eager"</code>: Loads the image without lazy-loading delay; this is the default behaviour.
+        </li>
+      </ul>
+
+      <p><strong>Tip:</strong> Avoid lazy-loading important above-the-fold images, such as the main hero image.</p>
+
+      <h3>Important Video and Audio Attributes</h3>
+
+      <ul>
+        <li><code>controls</code>: Shows playback controls.</li>
+        <li><code>autoplay</code>: Requests automatic playback.</li>
+        <li><code>muted</code>: Starts without sound.</li>
+        <li><code>loop</code>: Repeats playback.</li>
+        <li><code>preload</code>: Hints how much media data to load:
+          <ul>
+            <li><code>none</code>: Do not preload.</li>
+            <li><code>metadata</code>: Load basic information, such as duration.</li>
+            <li><code>auto</code>: Browser may preload more data, potentially the whole file.</li>
+          </ul>
+        </li>
+        <li><code>playsinline</code>: Allows inline video playback on supported mobile browsers.</li>
+        <li><code>poster</code> (video): Displays a thumbnail before playback.</li>
+      </ul>
+
+      <p><strong>Important:</strong> Browsers commonly block autoplay with sound. <code>preload</code> is a hint, not a
+        guarantee.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>10. HTML List Tags</h2>
+
+      <table border="1">
+        <tr>
+          <th>Tag</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>&lt;ul&gt;</td>
+          <td>Creates an unordered list with bullet points.</td>
+        </tr>
+        <tr>
+          <td>&lt;ol&gt;</td>
+          <td>Creates an ordered list with numbering.</td>
+        </tr>
+        <tr>
+          <td>&lt;li&gt;</td>
+          <td>Represents an individual list item.</td>
+        </tr>
+        <tr>
+          <td>&lt;dl&gt;</td>
+          <td>Creates a description list.</td>
+        </tr>
+        <tr>
+          <td>&lt;dt&gt;</td>
+          <td>Defines a term in a description list.</td>
+        </tr>
+        <tr>
+          <td>&lt;dd&gt;</td>
+          <td>Provides the term's description.</td>
+        </tr>
+      </table>
+
+      <h3>Unordered List</h3>
+
+      <pre><code>&lt;ul&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+
+      <h3>Ordered List</h3>
+
+      <pre><code>&lt;ol&gt;
+    &lt;li&gt;Learn HTML&lt;/li&gt;
+    &lt;li&gt;Learn CSS&lt;/li&gt;
+    &lt;li&gt;Learn JavaScript&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+
+      <h3>Description List</h3>
+
+      <pre><code>&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;Used to structure webpages.&lt;/dd&gt;
+
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Used to style webpages.&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>11. HTML Form Tags</h2>
+
+      <p>Forms collect information from users and can submit it to a server.</p>
+
+      <table border="1">
+        <tr>
+          <th>Tag</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>&lt;form&gt;</td>
+          <td>Groups form controls and handles submission.</td>
+        </tr>
+        <tr>
+          <td>&lt;label&gt;</td>
+          <td>Provides a description for a form control.</td>
+        </tr>
+        <tr>
+          <td>&lt;input&gt;</td>
+          <td>Accepts different types of user input.</td>
+        </tr>
+        <tr>
+          <td>&lt;textarea&gt;</td>
+          <td>Creates a multiline text input.</td>
+        </tr>
+        <tr>
+          <td>&lt;button&gt;</td>
+          <td>Creates a clickable button.</td>
+        </tr>
+        <tr>
+          <td>&lt;select&gt;</td>
+          <td>Creates a dropdown menu.</td>
+        </tr>
+        <tr>
+          <td>&lt;option&gt;</td>
+          <td>Defines a dropdown choice.</td>
+        </tr>
+        <tr>
+          <td>&lt;optgroup&gt;</td>
+          <td>Groups related dropdown options.</td>
+        </tr>
+        <tr>
+          <td>&lt;fieldset&gt;</td>
+          <td>Groups related form controls.</td>
+        </tr>
+        <tr>
+          <td>&lt;legend&gt;</td>
+          <td>Provides a title for a fieldset.</td>
+        </tr>
+        <tr>
+          <td>&lt;datalist&gt;</td>
+          <td>Provides predefined input suggestions.</td>
+        </tr>
+        <tr>
+          <td>&lt;output&gt;</td>
+          <td>Displays a calculation or action result.</td>
+        </tr>
+      </table>
+
+      <h3>Registration Form Example</h3>
+
+      <pre><code>&lt;form action="/register" method="POST"&gt;
+
+    &lt;fieldset&gt;
+        &lt;legend&gt;Registration Details&lt;/legend&gt;
+
+        &lt;label for="name"&gt;Name:&lt;/label&gt;
+        &lt;input type="text" id="name" name="name" required&gt;
+
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" required&gt;
+
+        &lt;label for="password"&gt;Password:&lt;/label&gt;
+        &lt;input type="password" id="password"
+               name="password" required&gt;
+
+        &lt;button type="submit"&gt;Register&lt;/button&gt;
+    &lt;/fieldset&gt;
+
+&lt;/form&gt;</code></pre>
+
+      <h3>Important Form Attributes</h3>
+
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>action</td>
+          <td>Specifies where form data is submitted.</td>
+        </tr>
+        <tr>
+          <td>method</td>
+          <td>Specifies how data is sent, commonly GET or POST.</td>
+        </tr>
+        <tr>
+          <td>name</td>
+          <td>Identifies a field in submitted form data.</td>
+        </tr>
+        <tr>
+          <td>id</td>
+          <td>Identifies the HTML element.</td>
+        </tr>
+        <tr>
+          <td>value</td>
+          <td>Specifies the initial or selected input value.</td>
+        </tr>
+        <tr>
+          <td>required</td>
+          <td>Makes a field mandatory.</td>
+        </tr>
+        <tr>
+          <td>placeholder</td>
+          <td>Displays a hint inside an input.</td>
+        </tr>
+        <tr>
+          <td>for</td>
+          <td>Connects a label to an input using its ID.</td>
+        </tr>
+      </table>
+
+      <h3>ID vs Name vs Value</h3>
+
+      <ul>
+        <li><code>id</code>: Identifies the HTML element and can connect it to a label.</li>
+        <li><code>name</code>: Identifies the field in submitted form data.</li>
+        <li><code>value</code>: Contains the data associated with that field.</li>
+      </ul>
+
+      <h4>Example</h4>
+
+      <pre><code>&lt;input type="text"
+       id="studentName"
+       name="fullName"
+       value="Rahul Sharma"&gt;</code></pre>
+
+      <p>If the user changes the input to Rahul Kumar, the submitted data is:</p>
+
+      <pre><code>fullName = Rahul Kumar</code></pre>
+
+      <h3>Important Input Types</h3>
+
+      <table border="1">
+        <tr>
+          <th>Type</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>text</td>
+          <td>Accepts normal text.</td>
+        </tr>
+        <tr>
+          <td>password</td>
+          <td>Accepts password text, visually concealed by default.</td>
+        </tr>
+        <tr>
+          <td>email</td>
+          <td>Accepts email addresses and provides basic browser validation.</td>
+        </tr>
+        <tr>
+          <td>number</td>
+          <td>Accepts numeric input.</td>
+        </tr>
+        <tr>
+          <td>tel</td>
+          <td>Accepts telephone number input.</td>
+        </tr>
+        <tr>
+          <td>date</td>
+          <td>Allows date selection.</td>
+        </tr>
+        <tr>
+          <td>radio</td>
+          <td>Selects one option from a group.</td>
+        </tr>
+        <tr>
+          <td>checkbox</td>
+          <td>Selects independent options.</td>
+        </tr>
+        <tr>
+          <td>file</td>
+          <td>Allows file selection for uploading.</td>
+        </tr>
+        <tr>
+          <td>submit</td>
+          <td>Submits the form.</td>
+        </tr>
+        <tr>
+          <td>reset</td>
+          <td>Resets controls to their initial values.</td>
+        </tr>
+        <tr>
+          <td>button</td>
+          <td>Creates a general button without automatic form submission.</td>
+        </tr>
+        <tr>
+          <td>search</td>
+          <td>Accepts search queries.</td>
+        </tr>
+        <tr>
+          <td>url</td>
+          <td>Accepts URLs with basic browser validation.</td>
+        </tr>
+        <tr>
+          <td>range</td>
+          <td>Creates a numeric slider.</td>
+        </tr>
+        <tr>
+          <td>hidden</td>
+          <td>Stores a form value without displaying a visible control.</td>
+        </tr>
+      </table>
+
+      <p><strong>Important:</strong> HTML validation does not replace backend validation. Always validate untrusted data
+        on the server.</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>12. HTML Tables</h2>
+
+      <p>Tables organize information into rows and columns.</p>
+
+      <table border="1">
+        <tr>
+          <th>Tag / Attribute</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>&lt;table&gt;</td>
+          <td>Creates a table.</td>
+        </tr>
+        <tr>
+          <td>&lt;tr&gt;</td>
+          <td>Creates a table row.</td>
+        </tr>
+        <tr>
+          <td>&lt;th&gt;</td>
+          <td>Creates a header cell.</td>
+        </tr>
+        <tr>
+          <td>&lt;td&gt;</td>
+          <td>Creates a data cell.</td>
+        </tr>
+        <tr>
+          <td>&lt;caption&gt;</td>
+          <td>Provides a table title.</td>
+        </tr>
+        <tr>
+          <td>&lt;thead&gt;</td>
+          <td>Groups header rows.</td>
+        </tr>
+        <tr>
+          <td>&lt;tbody&gt;</td>
+          <td>Groups main data rows.</td>
+        </tr>
+        <tr>
+          <td>&lt;tfoot&gt;</td>
+          <td>Groups summary/footer rows.</td>
+        </tr>
+        <tr>
+          <td>colspan</td>
+          <td>Makes a cell span multiple columns.</td>
+        </tr>
+        <tr>
+          <td>rowspan</td>
+          <td>Makes a cell span multiple rows.</td>
+        </tr>
+      </table>
+
+      <h3>Basic Structure</h3>
+
+      <pre><code>&lt;table&gt;
+    &lt;caption&gt;Student Report Card&lt;/caption&gt;
+
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Subject&lt;/th&gt;
+            &lt;th&gt;Marks&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;English&lt;/td&gt;
+            &lt;td&gt;85&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Total&lt;/th&gt;
+            &lt;td&gt;85&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+
+      <h3>Remember</h3>
+
+      <ul>
+        <li><code>&lt;th&gt;</code>: Heading cell.</li>
+        <li><code>&lt;td&gt;</code>: Data cell.</li>
+        <li><code>colspan</code>: Merges columns.</li>
+        <li><code>rowspan</code>: Merges rows.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>13. HTML Container and Semantic Tags</h2>
+
+      <p>A container groups HTML elements for organization, styling or management.</p>
+
+      <table border="1">
+        <tr>
+          <th>Tag</th>
+          <th>Purpose</th>
+        </tr>
+        <tr>
+          <td>&lt;div&gt;</td>
+          <td>Generic block-level container.</td>
+        </tr>
+        <tr>
+          <td>&lt;span&gt;</td>
+          <td>Generic inline container.</td>
+        </tr>
+        <tr>
+          <td>&lt;header&gt;</td>
+          <td>Introductory content for a page or section.</td>
+        </tr>
+        <tr>
+          <td>&lt;nav&gt;</td>
+          <td>Contains important navigation links.</td>
+        </tr>
+        <tr>
+          <td>&lt;main&gt;</td>
+          <td>Main content of the webpage.</td>
+        </tr>
+        <tr>
+          <td>&lt;section&gt;</td>
+          <td>Groups related content under a topic.</td>
+        </tr>
+        <tr>
+          <td>&lt;article&gt;</td>
+          <td>Represents independent content.</td>
+        </tr>
+        <tr>
+          <td>&lt;aside&gt;</td>
+          <td>Contains supplementary or related content, such as a sidebar.</td>
+        </tr>
+        <tr>
+          <td>&lt;footer&gt;</td>
+          <td>Footer information for a page or section.</td>
+        </tr>
+        <tr>
+          <td>&lt;address&gt;</td>
+          <td>Contact information for the nearest article or whole page.</td>
+        </tr>
+      </table>
+
+      <h3>What is Semantic HTML?</h3>
+
+      <p>Semantic HTML means using elements that clearly describe the meaning and purpose of content.</p>
+
+      <h4>Example</h4>
+
+      <pre><code>&lt;header&gt;
+    &lt;h1&gt;My Portfolio&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;nav&gt;
+    &lt;a href="#about"&gt;About&lt;/a&gt;
+    &lt;a href="#projects"&gt;Projects&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;main&gt;
+    &lt;section id="about"&gt;
+        &lt;h2&gt;About Me&lt;/h2&gt;
+        &lt;p&gt;I am a software engineering student.&lt;/p&gt;
+    &lt;/section&gt;
+
+    &lt;article&gt;
+        &lt;h2&gt;My Latest Project&lt;/h2&gt;
+        &lt;p&gt;A task management application.&lt;/p&gt;
+    &lt;/article&gt;
+
+    &lt;aside&gt;
+        &lt;p&gt;Related information.&lt;/p&gt;
+    &lt;/aside&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Copyright 2026&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+
+      <h3>Benefits of Semantic HTML</h3>
+
+      <ul>
+        <li>Makes code easier to understand and maintain.</li>
+        <li>Improves document structure.</li>
+        <li>Helps assistive technologies navigate content.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p><em>End of HTML Notes | Learn • Practice • Build</em></p>
+  </footer>
+
+</body>
+
+</html>
